@@ -10,11 +10,12 @@ The Colorado Startups region for Durango, Bayfield, Ignacio, Florida Mesa, Anima
 
 | Metric | Value | Link |
 | --- | --- | --- |
-| Footprint | 98 sq mi (1.03x Silicon Valley, 21.8 mi span, 8 corridors; synced from `data/cs-regions.json`) | [coloradostartups.org/regions/therma-mesa/](https://coloradostartups.org/regions/therma-mesa/) |
+| Footprint | 98 sq mi (1.03x Silicon Valley, 21.8 mi span, 8 corridors; live in `coloradostartups.org/data/regions.json`) | [coloradostartups.org/regions/therma-mesa/](https://coloradostartups.org/regions/therma-mesa/) |
 | Core cities | Durango, Bayfield, Ignacio | [Map view](https://thermamesa.co/map/) |
 | Corridor and nearby | Florida Mesa, Animas Valley, San Juan Basin, Pagosa Springs, Telluride | [Board #26](https://github.com/orgs/Colorado-Startups/projects/26) |
 | Website | `thermamesa.co` | [https://thermamesa.co](https://thermamesa.co) |
-| MCP endpoint | `/mcp` (10 read-only tools) | [https://thermamesa.co/ai/](https://thermamesa.co/ai/) |
+| Site runtime | Shared `@cs/region` compiler | [website/sites/therma-mesa](https://github.com/Colorado-Startups/website/tree/main/sites/therma-mesa) |
+| MCP endpoint | `/mcp` (Streamable HTTP) | [https://thermamesa.co/ai/](https://thermamesa.co/ai/) |
 | Project board | Board #26 | [Colorado Startups Project #26](https://github.com/orgs/Colorado-Startups/projects/26) |
 | Prism palette | Light-only `#75E07C` + `#001970` navy floor | [Brand guide](https://colorado-startups.github.io/brand/) |
 | License | `CC0-1.0` | [LICENSE](LICENSE) |
@@ -23,11 +24,10 @@ The Colorado Startups region for Durango, Bayfield, Ignacio, Florida Mesa, Anima
 
 ```mermaid
 flowchart LR
-  CS["coloradostartups.org<br/>data/regions.json"] --> SY["sync-cs-data.yml<br/>daily 06:27 UTC"]
-  SY --> ISSUE["Handoff Issue<br/>data/cs-regions.json"]
-  ISSUE --> CI["ci / ci-ok + DCO"]
-  CI --> SITE["thermamesa.co"]
-  CI --> MCP["/mcp"]
+  TM["Colorado-Startups/therma-mesa<br/>Doctrine &amp; data/"] --> Web["Colorado-Startups/website<br/>region/ + sites/therma-mesa/"]
+  Hubs["6 Data Hubs + D1"] --> Web
+  Web --> CI["deploy-gate + Workers"]
+  CI --> SITE["thermamesa.co + /mcp"]
 ```
 
 ## Contributing and governance
