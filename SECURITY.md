@@ -11,7 +11,7 @@ No bounty. Acknowledgement within seven days is the goal.
 
 ## Risks
 
-Therma Mesa (`Colorado-Startups/therma-mesa`) is documents, region data, and a static website (`thermamesa.co`) with an `/mcp` endpoint: no user accounts, data-storing forms, or user credentials in normal operation.
+Therma Mesa (`Colorado-Startups/therma-mesa`) is public documentation and region data (`thermamesa.co`, built from `Colorado-Startups/website`): no user accounts, data-storing forms, or user credentials in normal operation.
 
 | Realistic risk, in order | Guard |
 | --- | --- |
@@ -27,7 +27,7 @@ Therma Mesa (`Colorado-Startups/therma-mesa`) is documents, region data, and a s
 | Required status checks | `ci / ci-ok` (`.github/workflows/ci.yml`) and `DCO` (`.github/dco.yml`) |
 | Secret scanning | GitHub secret scanning with blocking push protection; free for a public repository |
 | Fork pull requests | Read-only token, no secrets; a new contributor's first run waits for maintainer approval |
-| Dependabot updates | Weekly for `github-actions` and `npm` with a 14-day cooldown in `.github/dependabot.yml` |
+| Dependabot updates | Weekly for `github-actions` with a 14-day cooldown in `.github/dependabot.yml` |
 | Work tracking | [Board #26](https://github.com/orgs/Colorado-Startups/projects/26) |
 
 ## Dependencies
@@ -39,4 +39,4 @@ Therma Mesa (`Colorado-Startups/therma-mesa`) is documents, region data, and a s
 
 ## Secrets
 
-No repository secrets are required by `.github/workflows/ci.yml` or `.github/workflows/sync-cs-data.yml`. `sync-cs-data.yml` uses the scoped `GITHUB_TOKEN` (`contents: read`, `issues: write`) on its sync job to open a deduplicated handoff issue when `https://coloradostartups.org/data/regions.json` changes relative to `data/cs-regions.json`.
+No repository secrets are required. CI runs read-only via `.github/workflows/ci.yml`.
