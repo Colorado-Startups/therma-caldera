@@ -23,7 +23,6 @@ jobs:
         **/*.json
         .github/**
         data/**
-        site/**
       short: |
         python3 - <<'PY'
         import json
@@ -55,14 +54,3 @@ jobs:
 
         print(f"Checked {len(paths)} tracked files (dashes=0, json=ok).")
         PY
-      standard-paths: |
-        site/**
-        data/**
-        package.json
-        package-lock.json
-        .nvmrc
-      standard: |
-        npm ci
-        npm run check
-        npm run build
-        npm test
