@@ -1,5 +1,5 @@
 name: Add your organisation
-description: Put a startup, company, university, lab, institution, or community group on the Therma Mesa map.
+description: Put a startup, company, university, lab, institution, or community group on the Therma Caldera map.
 title: "[org] "
 labels: ["data"]
 type: Task
@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Each organisation on thermamesa.co needs one public source that says
+        Each organisation on thermacaldera.co needs one public source that says
         what it does and where in Southwest Colorado it operates. A maintainer
         checks the source before it goes live.
   - type: input
