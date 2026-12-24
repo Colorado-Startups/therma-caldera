@@ -1,6 +1,6 @@
 # Therma Caldera
 
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/951245d3da9576044280c21a931d284caac88baf/dist/crests/therma-caldera-512.png" alt="Therma Caldera crest" width="72">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.10.0/dist/crests/therma-caldera-512.png" alt="Therma Caldera crest" width="72">
 
 The Colorado Startups region for Durango, Bayfield, Ignacio, Florida Mesa, Animas Valley, San Juan Basin, and Pagosa Springs.
 
@@ -17,7 +17,8 @@ The Colorado Startups region for Durango, Bayfield, Ignacio, Florida Mesa, Anima
 | Site runtime | Shared `@cs/region` compiler | [website/sites/therma-caldera](https://github.com/Colorado-Startups/website/tree/main/sites/therma-caldera) |
 | MCP endpoint | `/mcp` (Streamable HTTP) | [https://thermacaldera.co/ai/](https://thermacaldera.co/ai/) |
 | Project board | Board #26 | [Colorado Startups Project #26](https://github.com/orgs/Colorado-Startups/projects/26) |
-| Prism palette | Light-only `#75E07C` + `#001970` navy floor | [Brand guide](https://colorado-startups.github.io/brand/) |
+| Prism palette | Light-only Brand v5.10.0 `#75E07C` + `#001970` navy floor | [Brand guide](https://colorado-startups.github.io/brand/) |
+| Hero Agents | Colorado Startups keepers and Colympus teammates on `thermacaldera.co` are Hero Agents powered by AI and run by Colorado Startups, with human review | [`brand@v5.10.0` (Decision 147)](https://github.com/Colorado-Startups/brand/releases/tag/v5.10.0) |
 | License | `CC0-1.0` | [LICENSE](LICENSE) |
 
 ## Data and site pipeline
